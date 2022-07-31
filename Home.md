@@ -1,5 +1,11 @@
 Welcome to the VerilogWriter.jl wiki!
 
+## 0.2.0
+
++ Add more Verilog operators 
++ Slice, bitselect now available
++ Output Verilog (`always` and `always @*`)
+
 ## 0.1.0
 Initial version. 
 
