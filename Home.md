@@ -1,5 +1,11 @@
 Welcome to the VerilogWriter.jl wiki!
 
+## 0.2.2
+
++ More flexible interpolations in converter functions
++ Add various unit tests
++ Wireexpr literals with bit width specification (available only from constructors)
+
 ## 0.2.1
 
 + Generated objects can now be interpolated back into Verilog-like codes
