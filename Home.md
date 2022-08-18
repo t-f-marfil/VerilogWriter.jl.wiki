@@ -1,5 +1,9 @@
 Welcome to the VerilogWriter.jl wiki!
 
+## 0.3.0
++ Add Finite State Machines and the handlers
++ Add case statements
+
 ## 0.2.2
 
 + More flexible interpolations in converter functions
