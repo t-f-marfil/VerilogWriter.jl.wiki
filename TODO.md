@@ -1,3 +1,5 @@
+1. assign-nee reg detection
+
 1. bit width inference
 
-2. auto wire/reg declaration
+1. auto wire/reg declaration
