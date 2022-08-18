@@ -1,4 +1,4 @@
-# inferences
+# Inferences
 
 1. assign-nee reg detection
 
