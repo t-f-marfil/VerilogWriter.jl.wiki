@@ -1,5 +1,9 @@
 Welcome to the VerilogWriter.jl wiki!
 
+## 0.3.1
++ Add automatic reset of always blocks
++ Add wire width inference
+
 ## 0.3.0
 + Add Finite State Machines and the handlers
 + Add case statements
