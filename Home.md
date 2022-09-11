@@ -1,5 +1,12 @@
 Welcome to the VerilogWriter.jl wiki!
 
+## 0.3.2
++ Bug fix in parsers
+  + `a+b+c` and `p*q*r*...` parsed wrong in previous implementations
++ Introduced macros for constructing FSM
++ Add indexed part select
++ Add module instantiation
+
 ## 0.3.1
 + Add automatic reset of always blocks
 + Add wire width inference
