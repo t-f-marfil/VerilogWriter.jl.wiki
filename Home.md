@@ -3,6 +3,7 @@ Welcome to the VerilogWriter.jl wiki!
 ## 0.3.3
 + Bug fix in width inference, stronger inference implemented
 + new way to create `Vmodule` object with `vpush!`
++ support for 2d reg
 
 ## 0.3.2
 + Bug fix in parsers
