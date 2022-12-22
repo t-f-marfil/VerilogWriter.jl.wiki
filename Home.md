@@ -29,7 +29,7 @@ Welcome to the VerilogWriter.jl wiki!
 ## 0.2.1
 
 + Generated objects can now be interpolated back into Verilog-like codes
-+ Reduction Operator (`&, |, ^`), conditional operators (`&&, ||`), which are not Julia operators, are available inside quotation 
++ Reduction Operator (`&, |, ^`), conditional operators (`&&, ||`), some of which are not Julia operators, are available inside quotation 
 
 ## 0.2.0
 
