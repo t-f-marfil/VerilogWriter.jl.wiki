@@ -1,4 +1,8 @@
 Welcome to the VerilogWriter.jl wiki!
+## 0.4.0
++ Add Mid-level functionalities
++ Interpolation of objects inside converter macro is available
+    + Converter functions are removed instead
 
 ## 0.3.3
 + Bug fix in width inference, stronger inference implemented
